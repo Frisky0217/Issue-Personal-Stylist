@@ -7,7 +7,7 @@
 | Start | `npm run dev` → http://localhost:3000 |
 | Live URL (Vercel) | unknown |
 | Supabase project | unknown |
-| GitHub repo | Frisky0217/Issue-Personal-Stylist (no `origin` remote set locally as of 2026-12-14) |
+| GitHub repo | Frisky0217/Issue-Personal-Stylist (`origin`) |
 
 @AGENTS.md
 
